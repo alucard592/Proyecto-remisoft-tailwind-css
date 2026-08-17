@@ -1,0 +1,356 @@
+/* Contenedor del formulario */
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 8px 4px;
+    min-width: 300px;
+}
+
+/* Encabezado */
+.auth-header {
+    margin-bottom: 8px;
+}
+
+.auth-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--texto);
+    letter-spacing: -0.4px;
+    margin-bottom: 4px;
+}
+
+.auth-subtitle {
+    font-size: 0.85rem;
+    color: var(--texto-muted);
+}
+
+/* Mensaje de error */
+.auth-error {
+    font-size: 0.82rem;
+    color: var(--rojo);
+    background: var(--rojo-light);
+    border: 1px solid var(--rojo-mid);
+    border-radius: 8px;
+    padding: 8px 12px;
+    margin-bottom: 4px;
+}
+
+/* Botón ocupa todo el ancho */
+.auth-btn {
+    width: 100%;
+    justify-content: center;
+    margin-top: 4px;
+    padding: 10px 20px;
+}
+
+.auth-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Grid de dos columnas para nombre/apellido */
+.form-row-2col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+/* Wrapper solo del input, para que el botón se posicione relativo a él */
+.password-input-wrapper {
+    position: relative;
+}
+
+.password-toggle-input {
+    padding-right: 46px;
+}
+
+.password-toggle-btn {
+    position: absolute;
+    top: 0;
+    right: 12px;
+    bottom: 0;
+    height: 100%;
+    border: none;
+    background: transparent;
+    color: var(--texto-muted);
+    cursor: pointer;
+    padding: 0 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+}
+
+.password-toggle-icon {
+    font-size: 20px;
+    display: block;
+}
+
+/* Checkbox de términos */
+.form-check-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 0.75rem;
+    color: var(--texto-muted);
+    cursor: pointer;
+}
+
+.form-check-input {
+    margin-top: 2px;
+    accent-color: var(--rojo);
+    flex-shrink: 0;
+}
+
+
+/* Página de reset de contraseña */
+.reset-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg);
+    padding: 20px;
+}
+
+/* Enlace de texto en formularios de auth */
+.auth-link {
+  background: none;
+  border: none;
+  color: var(--rojo);
+  font-size: 0.82rem;
+  cursor: pointer;
+  padding: 4px 0;
+  text-align: center;
+  width: 100%;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ── FORGOT PASSWORD ── */
+.forgot-input-wrapper {
+  position: relative;
+}
+
+.forgot-input-wrapper.input-error .form-input {
+  border-color: var(--amarillo);
+  box-shadow: 0 0 0 3px rgba(239, 159, 39, 0.15);
+}
+
+.forgot-input-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--amarillo);
+  font-size: 20px;
+  pointer-events: none;
+}
+
+.forgot-field-error {
+  font-size: 0.8rem;
+  color: var(--amarillo);
+  margin-top: 5px;
+}
+
+/* Estado de éxito */
+.forgot-success {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+  padding: 8px 0;
+}
+
+.forgot-success-icon .material-symbols-outlined {
+  font-size: 56px;
+  color: var(--verde);
+}
+
+.forgot-success-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--verde);
+}
+
+.forgot-success-msg {
+  font-size: 0.88rem;
+  color: var(--texto-muted);
+  line-height: 1.6;
+}
+/* Tarjeta contenedora en páginas de reset/forgot */
+.reset-page .auth-form {
+  background: var(--bg-card);
+  border-radius: 20px;
+  padding: 36px;
+  max-width: 420px;
+  width: 100%;
+  border: 1px solid var(--borde);
+  box-shadow: 26px 26px 26px rgba(0, 0, 0, 0.1);
+}
+/* Logo centrado en páginas de auth independientes */
+.reset-page-logo {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 1.8rem;
+  color: var(--rojo-dark);
+  letter-spacing: -0.5px;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.reset-page-logo span {
+  color: var(--amarillo);
+}
+.mockup-section-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #6c757d;
+}
+
+.mockup-section-subtitle {
+  font-family: 'Syne', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #6c757d;
+}
+
+.inventory-alert {
+  margin-top: 12px;
+  padding: 10px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  border: 1px solid #dee2e6;
+}
+
+.inventory-alert-title {
+  font-size: 0.65rem;
+  color: #a30000;
+  font-weight: 500;
+  margin-bottom: 3px;
+}
+
+.inventory-alert-text {
+  font-size: 0.68rem;
+  color: #6c757d;
+}
+
+.roles-title {
+  color: #fff;
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  font-weight: 700;
+  letter-spacing: -1px;
+  margin-bottom: 12px;
+}
+
+/* ── FORMULARIOS (movido desde index.css) ── */
+.auth-card {
+    background: var(--bg-card);
+    border-radius: 20px;
+    padding: 36px;
+    border: 1px solid var(--borde);
+    box-shadow: var(--sombra);
+}
+.auth-card h3 {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+    letter-spacing: -0.4px;
+}
+.auth-card .auth-sub {
+    font-size: 0.83rem;
+    color: var(--texto-muted);
+    margin-bottom: 24px;
+    font-weight: 300;
+}
+.form-group { margin-bottom: 14px; }
+.form-label {
+    display: block;
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: var(--texto-muted);
+    margin-bottom: 5px;
+}
+.form-input {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1.5px solid var(--borde);
+    border-radius: 10px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.9rem;
+    background: #fdfaf7;
+    color: var(--texto);
+    transition: border-color 0.15s, box-shadow 0.15s;
+    outline: none;
+}
+.form-input:focus {
+    border-color: var(--rojo);
+    box-shadow: 0 0 0 3px rgba(216,90,48,0.12);
+}
+.form-input::placeholder { color: #b0a9a2; }
+.form-select {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1.5px solid var(--borde);
+    border-radius: 10px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.9rem;
+    background: #fdfaf7;
+    color: var(--texto);
+    transition: border-color 0.15s;
+    outline: none;
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%235F5E5A' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+}
+.form-select:focus { border-color: var(--rojo); box-shadow: 0 0 0 3px rgba(216,90,48,0.12); }
+.btn-form {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    border: none;
+    font-family: 'DM Sans', sans-serif;
+    margin-top: 6px;
+    transition: all 0.18s;
+}
+.btn-form-primary {
+    background: var(--rojo);
+    color: #fff;
+}
+.btn-form-primary:hover { background: var(--rojo-dark); transform: translateY(-1px); }
+.btn-form-outline {
+    background: transparent;
+    color: var(--rojo-dark);
+    border: 1.5px solid #F0997B;
+}
+.btn-form-outline:hover { background: var(--rojo-light); }
+.auth-divider {
+    text-align: center;
+    font-size: 0.75rem;
+    color: var(--texto-muted);
+    margin: 14px 0;
+    position: relative;
+}
+.auth-divider::before, .auth-divider::after {
+    content: '';
+    position: absolute;
+    top: 50%; width: 38%;
+    height: 1px; background: var(--borde);
+}
+.auth-divider::before { left: 0; }
+.auth-divider::after { right: 0; }
